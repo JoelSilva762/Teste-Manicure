@@ -772,4 +772,1261 @@
         }
 
         .testimonial-card::before {
-            c
+            content: '"';
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            color: var(--gold);
+            opacity: 0.2;
+            line-height: 1;
+        }
+
+        .testimonial-stars {
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .testimonial-text {
+            font-size: 1rem;
+            color: var(--text-medium);
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--gray-mint);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--green);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-info h4 {
+            font-size: 1rem;
+            color: var(--text-dark);
+            margin-bottom: 3px;
+        }
+
+        .testimonial-info span {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        /* FAQ */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border-radius: 16px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+
+        .faq-item.active {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            padding: 25px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--text-dark);
+            font-size: 1.05rem;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            color: var(--green);
+        }
+
+        .faq-question i {
+            color: var(--gold);
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 30px;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 30px 25px;
+        }
+
+        .faq-answer p {
+            color: var(--text-medium);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        /* Contact */
+        .contact-section {
+            background: linear-gradient(135deg, var(--gray-mint) 0%, var(--gray-light) 100%);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info h3 {
+            font-size: 2rem;
+            color: var(--green);
+            margin-bottom: 20px;
+        }
+
+        .contact-info > p {
+            color: var(--text-medium);
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .contact-item i {
+            width: 50px;
+            height: 50px;
+            background: var(--white);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--green);
+            font-size: 1.2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            flex-shrink: 0;
+        }
+
+        .contact-item h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .contact-item p, .contact-item a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .contact-item a:hover {
+            color: var(--gold);
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 50px;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.06);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid var(--gray-light);
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            background: var(--gray-light);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: var(--white);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--green);
+            color: var(--white);
+            padding: 18px;
+            border: none;
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .submit-btn:hover {
+            background: var(--gold);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(212, 176, 106, 0.3);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--green);
+            color: var(--white);
+            padding: 80px 5% 40px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--gold);
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.7);
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .footer-links h4 {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            color: var(--gold);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.8rem;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+            z-index: 999;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.4);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+            }
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text {
+                order: 2;
+            }
+
+            .hero-image {
+                order: 1;
+                max-width: 600px;
+                margin: 0 auto;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero-subtitle {
+                margin: 0 auto 40px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-badge {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .trends-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .space-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                padding: 30px;
+                gap: 20px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                color: var(--text-dark) !important;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-stats {
+                display: none;
+            }
+
+            .section {
+                padding: 60px 5%;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .trends-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .trend-card {
+                height: 300px;
+            }
+
+            .space-images {
+                grid-template-columns: 1fr;
+            }
+
+            .space-img.main {
+                grid-column: span 1;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .contact-form {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo">
+            <i class="fas fa-gem"></i>
+            Golden Nails
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#tendencias">Tendências</a></li>
+            <li><a href="#promocoes">Promoções</a></li>
+            <li><a href="#espaco">Espaço</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato" class="nav-cta">Agendar Agora</a></li>
+        </ul>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-tag">
+                    <i class="fas fa-sparkles"></i>
+                    Nail Design Premium em Manaus
+                </div>
+                <h1>Suas unhas <span>merecem destaque.</span></h1>
+                <p class="hero-subtitle">
+                    Nail design premium com atendimento rápido e sofisticado no shopping. 
+                    Transforme suas unhas em obras de arte com a exclusividade que você merece.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/5592992345678?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20no%20Golden%20Nails%20Studio." class="btn-primary" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Agendar Agora
+                    </a>
+                    <a href="#servicos" class="btn-outline">
+                        <i class="fas fa-arrow-down"></i>
+                        Conhecer Serviços
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=800&q=80" alt="Unhas elegantes em tons de verde e dourado">
+                <div class="hero-badge">
+                    <i class="fas fa-crown"></i>
+                    <div class="hero-badge-text">
+                        <strong>6+ Anos</strong>
+                        de excelência
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-number">2.500+</span>
+                <span class="stat-label">Clientes Satisfeitas</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">6</span>
+                <span class="stat-label">Anos de Experiência</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Serviços Premium</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">4.9</span>
+                <span class="stat-label">Avaliação Média</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="servicos">
+        <div class="section-header reveal">
+            <span class="section-tag">Nossos Serviços</span>
+            <h2 class="section-title">Cuidados que Elevam</h2>
+            <p class="section-subtitle">Cada serviço é pensado para oferecer o máximo de elegância, higiene e sofisticação.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-hand-sparkles"></i></div>
+                <h3>Manicure Tradicional</h3>
+                <span class="service-price">R$ 40 <span>/ sessão</span></span>
+                <div class="service-duration"><i class="far fa-clock"></i> 40 min</div>
+                <ul class="service-benefits">
+                    <li><i class="fas fa-check"></i> Cutilagem perfeita</li>
+                    <li><i class="fas fa-check"></i> Esmaltação impecável</li>
+                    <li><i class="fas fa-check"></i> Hidratação profunda</li>
+                </ul>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-shoe-prints"></i></div>
+                <h3>Pedicure</h3>
+                <span class="service-price">R$ 50 <span>/ sessão</span></span>
+                <div class="service-duration"><i class="far fa-clock"></i> 50 min</div>
+                <ul class="service-benefits">
+                    <li><i class="fas fa-check"></i> Tratamento completo</li>
+                    <li><i class="fas fa-check"></i> Remoção de calos</li>
+                    <li><i class="fas fa-check"></i> Esmaltação duradoura</li>
+                </ul>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Blindagem</h3>
+                <span class="service-price">R$ 70 <span>/ sessão</span></span>
+                <div class="service-duration"><i class="far fa-clock"></i> 60 min</div>
+                <ul class="service-benefits">
+                    <li><i class="fas fa-check"></i> Fortalecimento natural</li>
+                    <li><i class="fas fa-check"></i> Proteção de longa duração</li>
+                    <li><i class="fas fa-check"></i> Acabamento brilhante</li>
+                </ul>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-gem"></i></div>
+                <h3>Alongamento em Gel</h3>
+                <span class="service-price">R$ 180 <span>/ sessão</span></span>
+                <div class="service-duration"><i class="far fa-clock"></i> 90 min</div>
+                <ul class="service-benefits">
+                    <li><i class="fas fa-check"></i> Naturalidade extrema</li>
+                    <li><i class="fas fa-check"></i> Resistência premium</li>
+                    <li><i class="fas fa-check"></i> Design personalizado</li>
+                </ul>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-wind"></i></div>
+                <h3>Fibra de Vidro</h3>
+                <span class="service-price">R$ 220 <span>/ sessão</span></span>
+                <div class="service-duration"><i class="far fa-clock"></i> 100 min</div>
+                <ul class="service-benefits">
+                    <li><i class="fas fa-check"></i> Leveza incomparável</li>
+                    <li><i class="fas fa-check"></i> Flexibilidade natural</li>
+                    <li><i class="fas fa-check"></i> Durabilidade superior</li>
+                </ul>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                <h3>Nail Art Premium</h3>
+                <span class="service-price">R$ 35 <span>/ sessão</span></span>
+                <div class="service-duration"><i class="far fa-clock"></i> 30 min</div>
+                <ul class="service-benefits">
+                    <li><i class="fas fa-check"></i> Designs exclusivos</li>
+                    <li><i class="fas fa-check"></i> Tendências internacionais</li>
+                    <li><i class="fas fa-check"></i> Técnicas avançadas</li>
+                </ul>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-spa"></i></div>
+                <h3>Spa dos Pés</h3>
+                <span class="service-price">R$ 60 <span>/ sessão</span></span>
+                <div class="service-duration"><i class="far fa-clock"></i> 45 min</div>
+                <ul class="service-benefits">
+                    <li><i class="fas fa-check"></i> Esfoliação profunda</li>
+                    <li><i class="fas fa-check"></i> Massagem relaxante</li>
+                    <li><i class="fas fa-check"></i> Hidratação intensiva</li>
+                </ul>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-tools"></i></div>
+                <h3>Manutenção</h3>
+                <span class="service-price">R$ 120 <span>/ sessão</span></span>
+                <div class="service-duration"><i class="far fa-clock"></i> 60 min</div>
+                <ul class="service-benefits">
+                    <li><i class="fas fa-check"></i> Reposição completa</li>
+                    <li><i class="fas fa-check"></i> Tratamento de cutícula</li>
+                    <li><i class="fas fa-check"></i> Renovação do design</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trends Section -->
+    <section class="section" id="tendencias">
+        <div class="section-header reveal">
+            <span class="section-tag">Tendências 2026</span>
+            <h2 class="section-title">O Que Está em Alta</h2>
+            <p class="section-subtitle">Inspire-se nas últimas tendências de nail design que estão dominando o mundo da beleza.</p>
+        </div>
+        <div class="trends-grid">
+            <div class="trend-card reveal">
+                <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80" alt="Nail art moderna">
+                <div class="trend-overlay">
+                    <h4>Nail Arts Modernas</h4>
+                    <p>Geométricos, cromados e efeitos 3D</p>
+                </div>
+            </div>
+            <div class="trend-card reveal">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Francesinha elegante">
+                <div class="trend-overlay">
+                    <h4>Francesinhas Elegantes</h4>
+                    <p>Clássico reinventado com cores suaves</p>
+                </div>
+            </div>
+            <div class="trend-card reveal">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80" alt="Alongamento delicado">
+                <div class="trend-overlay">
+                    <h4>Alongamentos Delicados</h4>
+                    <p>Formatos naturais e leveza extrema</p>
+                </div>
+            </div>
+            <div class="trend-card reveal">
+                <img src="https://images.unsplash.com/photo-1610992015732-2449b76344ba?w=600&q=80" alt="Esmaltação minimalista">
+                <div class="trend-overlay">
+                    <h4>Esmaltações Minimalistas</h4>
+                    <p>Cores neutras e acabamento perfeito</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section class="section promo-section" id="promocoes">
+        <div class="section-header reveal">
+            <span class="section-tag">Ofertas Especiais</span>
+            <h2 class="section-title">Promoções do Mês</h2>
+            <p class="section-subtitle">Aproveite nossas condições exclusivas e experimente o luxo com preços especiais.</p>
+        </div>
+        <div class="promo-grid">
+            <div class="promo-card reveal">
+                <span class="promo-icon">✨</span>
+                <h3>Primeira Visita</h3>
+                <p>Seja bem-vinda ao Golden Nails! Ganhe 10% de desconto em qualquer serviço na sua primeira visita ao nosso studio.</p>
+                <span class="promo-price">10% OFF</span>
+                <a href="https://wa.me/5592992345678?text=Olá!%20Gostaria%20de%20agendar%20minha%20primeira%20visita%20com%2010%25%20OFF." class="promo-btn" target="_blank">Quero Agendar</a>
+            </div>
+
+            <div class="promo-card reveal">
+                <span class="promo-icon">💅</span>
+                <h3>Combo Completo</h3>
+                <p>Mão + Pé com tratamento completo. A praticidade que você precisa com o cuidado que você merece.</p>
+                <span class="promo-price">R$ 79</span>
+                <a href="https://wa.me/5592992345678?text=Olá!%20Tenho%20interesse%20no%20combo%20Mão%20+%20Pé%20por%20R$%2079." class="promo-btn" target="_blank">Aproveitar</a>
+            </div>
+
+            <div class="promo-card reveal">
+                <span class="promo-icon">🎁</span>
+                <h3>Fidelidade Premium</h3>
+                <p>Cliente fidelidade ganha nail art simples gratuita em todo procedimento acima de R$ 180.</p>
+                <span class="promo-price">Grátis</span>
+                <a href="https://wa.me/5592992345678?text=Olá!%20Quero%20saber%20mais%20sobre%20o%20programa%20de%20fidelidade." class="promo-btn" target="_blank">Participar</a>
+            </div>
+
+            <div class="promo-card reveal">
+                <span class="promo-icon">🔥</span>
+                <h3>Alongamento + Manutenção</h3>
+                <p>Agende seu alongamento em gel + manutenção programada com desconto exclusivo.</p>
+                <span class="promo-price">15% OFF</span>
+                <a href="https://wa.me/5592992345678?text=Olá!%20Gostaria%20de%20agendar%20alongamento%20+%20manutenção%20com%20desconto." class="promo-btn" target="_blank">Agendar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Space Section -->
+    <section class="section" id="espaco">
+        <div class="section-header reveal">
+            <span class="section-tag">Nosso Espaço</span>
+            <h2 class="section-title">Ambiente Premium</h2>
+            <p class="section-subtitle">Localizado estrategicamente dentro do shopping para sua total conveniência e conforto.</p>
+        </div>
+        <div class="space-content">
+            <div class="space-images reveal">
+                <div class="space-img main">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80" alt="Interior do estúdio Golden Nails">
+                </div>
+                <div class="space-img">
+                    <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&q=80" alt="Área de atendimento">
+                </div>
+                <div class="space-img">
+                    <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=600&q=80" alt="Detalhes do ambiente">
+                </div>
+            </div>
+            <div class="space-info reveal">
+                <h3 style="font-size: 2rem; color: var(--green); margin-bottom: 20px;">Um Refúgio de Beleza</h3>
+                <p style="color: var(--text-medium); line-height: 1.8; margin-bottom: 30px;">
+                    Nosso studio foi projetado para oferecer uma experiência sensorial completa. 
+                    Desde a iluminação especialmente calibrada até a climatização perfeita, 
+                    cada detalhe foi pensado para que você se sinta em um verdadeiro spa urbano.
+                </p>
+                
+                <div class="space-features">
+                    <div class="space-feature">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localização Privilegiada</h4>
+                            <p>Dentro do shopping center, fácil acesso e estacionamento</p>
+                        </div>
+                    </div>
+                    <div class="space-feature">
+                        <i class="fas fa-snowflake"></i>
+                        <div>
+                            <h4>Ambiente Climatizado</h4>
+                            <p>Temperatura ideal para seu conforto durante todo o ano</p>
+                        </div>
+                    </div>
+                    <div class="space-feature">
+                        <i class="fas fa-pump-soap"></i>
+                        <div>
+                            <h4>Higiene Máxima</h4>
+                            <p>Todos os materiais esterilizados e descartáveis de qualidade</p>
+                        </div>
+                    </div>
+                    <div class="space-feature">
+                        <i class="fas fa-couch"></i>
+                        <div>
+                            <h4>Conforto Premium</h4>
+                            <p>Poltronas ergonômicas e ambiente com música ambiente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" id="depoimentos">
+        <div class="section-header reveal">
+            <span class="section-tag">Depoimentos</span>
+            <h2 class="section-title">O Que Dizem Nossas Clientes</h2>
+            <p class="section-subtitle">A satisfação de quem confia no nosso trabalho é nossa maior conquista.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                    "Atendimento impecável e unhas perfeitas toda semana. O ambiente é um verdadeiro refúgio de paz no meio da correria do shopping. Fernanda é uma artista!"
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">LM</div>
+                    <div class="testimonial-info">
+                        <h4>Larissa Mendes</h4>
+                        <span>Empresária • Cliente há 2 anos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                    "Finalmente encontrei um lugar que entende o que é luxo sem exageros. O alongamento em gel ficou tão natural que ninguém acredita que não são minhas unhas reais."
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">JC</div>
+                    <div class="testimonial-info">
+                        <h4>Juliana Costa</h4>
+                        <span>Influencer • Cliente há 8 meses</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="testimonial-text">
+                    "A praticidade de ser atendida no shopping durante o expediente não tem preço. Agilidade, profissionalismo e um resultado impecável sempre. Super recomendo!"
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">AS</div>
+                    <div class="testimonial-info">
+                        <h4>Ana Souza</h4>
+                        <span>Advogada • Cliente há 1 ano</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="section-header reveal">
+            <span class="section-tag">Dúvidas</span>
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <p class="section-subtitle">Tire suas dúvidas sobre nossos procedimentos e agendamentos.</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    Quanto tempo dura o alongamento em gel?
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>O alongamento em gel tem duração de 3 a 4 semanas, dependendo do crescimento natural da unha e dos cuidados diários. Recomendamos a manutenção a cada 21 dias para manter o acabamento perfeito.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    Os materiais são realmente esterilizados?
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Sim! Todos os nossos instrumentos passam por processo rigoroso de esterilização em autoclave. Alicates, espátulas e outros itens metálicos são esterilizados após cada cliente. Itens descartáveis como lixas e palitos são de uso único.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    Preciso agendar com antecedência?
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Recomendamos agendar com 2 a 3 dias de antecedência para garantir o horário ideal, especialmente nos finais de semana. Aceitamos agendamentos via WhatsApp com resposta em até 2 horas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    É possível fazer alongamento em unhas roídas?
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Sim, é possível! O alongamento pode inclusive ajudar no processo de parar de roer as unhas. Durante a avaliação, analisamos a condição da unha natural para indicar a técnica mais adequada.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    Qual a forma de pagamento aceita?
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Aceitamos dinheiro, PIX, cartões de débito e crédito (parcelamos em até 3x sem juros para valores acima de R$ 150). Para sua segurança, trabalhamos com maquininha de cartão com pagamento por aproximação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contato">
+        <div class="section-header reveal">
+            <span class="section-tag">Contato</span>
+            <h2 class="section-title">Agende Seu Horário</h2>
+            <p class="section-subtitle">Entre em contato e vamos encontrar o melhor horário para você.</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info reveal">
+                <h3>Vamos Conversar</h3>
+                <p>Estamos prontos para atender você com todo o cuidado e atenção que merece. Escolha a forma mais conveniente:</p>
+                
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <a href="https://wa.me/5592992345678" target="_blank">(92) 99234-5678</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="far fa-envelope"></i>
+                    <div>
+                        <h4>E-mail</h4>
+                        <a href="mailto:contato@goldennailsstudio.com">contato@goldennailsstudio.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Localização</h4>
+                        <p>Manaus/AM - Dentro do Shopping Center</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="far fa-clock"></i>
+                    <div>
+                        <h4>Horário de Funcionamento</h4>
+                        <p>Seg a Sáb: 10h às 20h | Dom: 14h às 19h</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form reveal">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nome completo</label>
+                        <input type="text" id="name" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">WhatsApp</label>
+                        <input type="tel" id="phone" placeholder="(92) 99999-9999" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Serviço de interesse</label>
+                        <select id="service" required>
+                            <option value="">Selecione um serviço</option>
+                            <option value="manicure">Manicure Tradicional</option>
+                            <option value="pedicure">Pedicure</option>
+                            <option value="blindagem">Blindagem</option>
+                            <option value="alongamento-gel">Alongamento em Gel</option>
+                            <option value="fibra">Fibra de Vidro</option>
+                            <option value="nail-art">Nail Art Premium</option>
+                            <option value="spa">Spa dos Pés</option>
+                            <option value="manutencao">Manutenção</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Data preferida</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem (opcional)</label>
+                        <textarea id="message" placeholder="Alguma observação especial?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        Enviar pelo WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3><i class="fas fa-gem"></i> Golden Nails Studio</h3>
+                <p>Elevando a beleza das suas unhas com sofisticação, higiene e um atendimento premium que você merece. Localizado no coração do shopping em Manaus.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/5592992345678" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#servicos">Manicure & Pedicure</a></li>
+                    <li><a href="#servicos">Alongamentos</a></li>
+                    <li><a href="#servicos">Nail Art</a></li>
+                    <li><a href="#servicos">Spa dos Pés</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="#tendencias">Tendências</a></li>
+                    <li><a href="#promocoes">Promoções</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Política de Privacidade</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">CNPJ: 45.987.321/0001-12</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Golden Nails Studio. Todos os direitos reservados.</p>
+            <p>Desenvolvido com 💚 por Fernanda Lima</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/5592992345678?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20no%20Golden%20Nails%20Studio." class="whatsapp-float" target="_blank" title="Fale conosco pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+            });
+        });
+
+        // Scroll reveal animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOnScroll = () => {
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('active');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll();
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                // Close all
+                document.querySelectorAll('.faq-item').forEach(faq => {
+                    faq.classList.remove('active');
+                });
+                
+                // Open clicked if wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Contact Form - WhatsApp Integration
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const date = document.getElementById('date').value;
+            const message = document.getElementById('message').value;
+            
+            const serviceNames = {
+                'manicure': 'Manicure Tradicional',
+                'pedicure': 'Pedicure',
+                'blindagem': 'Blindagem',
+                'alongamento-gel': 'Alongamento em Gel',
+                'fibra': 'Fibra de Vidro',
+                'nail-art': 'Nail Art Premium',
+                'spa': 'Spa dos Pés',
+                'manutencao': 'Manutenção'
+            };
+            
+            let text = `Olá! Me chamo ${name} e gostaria de agendar um horário.\n\n`;
+            text += `*Serviço:* ${serviceNames[service]}\n`;
+            text += `*Data preferida:* ${date}\n`;
+            text += `*Meu contato:* ${phone}\n`;
+            if (message) {
+                text += `*Observação:* ${message}\n`;
+            }
+            text += `\nAguardo confirmação! 💅✨`;
+            
+            const encodedText = encodeURIComponent(text);
+            window.open(`https://wa.me/5592992345678?text=${encodedText}`, '_blank');
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Set min date to today
+        const dateInput = document.getElementById('date');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+    </script>
+</body>
+</html>
